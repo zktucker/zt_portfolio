@@ -10,7 +10,7 @@ Bioinformatician, Analytical Chemist, Molecular Biologist, Undergraduate Student
 
 ## Currently
 
-Standing on the shoulders of giants
+Researching modified nucleic acid thermodynamics for genotyping diagnostic applications.
 
 ### Specialized in
 
@@ -37,9 +37,13 @@ __Brigham Young University-Idaho__
 __Talmage Internship URA__
 
 
-## Publications
+## Presentations
 
+`Apr 2025, Apr 2026` __BYU-I Research and Creative Works Conference: Presented Poster__
 
+`July 2026` __BYU Department of Chemistry Talmage Internship Closing Symposium: 15 minute PowerPoint Presentation__
+
+`Oct 2026` __BYU College of Life Sciences Poster Presentation Competition: Presented Poster__
 
 
 
